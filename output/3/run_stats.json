@@ -1,0 +1,9 @@
+{
+  "evaluations": 21600,
+  "unique_outbreaks": 3600,
+  "recorded_compute_seconds": 6748.690339191817,
+  "mean_untreated_infected": 23.583333333333332,
+  "fraction_spreading": 0.7652777777777777,
+  "fraction_4plus_waves": 0.5144444444444445,
+  "fraction_10plus_waves": 0.3063888888888889
+}

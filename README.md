@@ -81,6 +81,29 @@ python -m experiment.experiments --config configs/full.json --resume output/1
 
 Replace `output/1` with the folder printed by your run. The runner verifies the saved configuration, dataset hashes, code, Python version, and package versions; changing any of them requires a new run. It may replay up to one unfinished batch (100 evaluations in the full config), then appends results without duplicates. A partial final CSV line is discarded. If interruption happens during report generation, the same command rebuilds reports from the complete raw results. No separate checkpoint log is created. Resume is available for runs started with this version of the runner; it cannot repair a damaged dataset or disk.
 
+### Sustained-spread dynamic follow-up
+
+The focused follow-up compares dynamic AR, MIG, and pure CIB on football with
+activity floor 0.45, beta 0.5/0.7, and 5%/10% budget caps. It uses three independent
+activity realizations per distribution and 200 paired outbreaks per realization
+and beta: 3,600 unique outbreaks and 21,600 method evaluations. See
+[SUSTAINED_DYNAMIC_FOLLOWUP.md](SUSTAINED_DYNAMIC_FOLLOWUP.md) for the design,
+benchmark, output interpretation, and pause/resume instructions.
+
+```bash
+python -m experiment.sustained_dynamic --config configs/sustained_dynamic.json
+```
+
+Pause with Ctrl+C. Continue in the folder printed by the runner:
+
+```bash
+python -m experiment.sustained_dynamic --config configs/sustained_dynamic.json --resume output/N
+```
+
+This separate runner saves untreated outbreak depth during evaluation and writes
+paired comparisons automatically. The original runner and configurations remain
+available for the earlier experiments.
+
 ## Study design and changes to describe in the paper
 
 **MIG comparison.** The former `dynamic/local` strategy measured only a candidate's immediate risk of infection. It has been replaced by `dynamic/mig`. Following [Shang et al., Eqs. 6–8](https://doi.org/10.1109/TCYB.2020.2989427), MIG estimates the reduction in infection risk among each candidate's susceptible neighbors if that candidate is immunized. In the current independent cascade model, the candidate's activation probability comes from the current infectious frontier and edge transmission probabilities are `p_uv = beta * a_u * a_v`. Neighbors already infected or immunized are excluded. MIG considers susceptible neighbors of the frontier, selects the highest positive score above `mig_threshold`, and is capped by `per_step` and the shared total budget. Both supplied configs use threshold 0 and one immunization per step.
