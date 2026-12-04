@@ -4,6 +4,31 @@ Compare static and dynamic network immunization using Activity Ranking (AR), Cas
 
 Code is in `experiment/`, settings in `configs/`, datasets in `data/`, and tests in `tests/`.
 
+## Adaptive versus immediate allocation
+
+The new experiment compares spending all immunizations immediately after a
+known infection with selecting nodes adaptively as the outbreak develops.
+It uses the same initial information and paired transmission futures for all
+policies. See [the research plan](ADAPTIVE_VS_UPFRONT_RESEARCH_PLAN.md) and
+[runner guide](ADAPTIVE_UPFRONT_RUNNER.md).
+
+```bash
+python -m experiment.adaptive_upfront --config configs/adaptive_upfront.json --output output/adaptive-upfront-full
+```
+
+Pause with Ctrl+C. Resume with:
+
+```bash
+python -m experiment.adaptive_upfront --config configs/adaptive_upfront.json --resume output/adaptive-upfront-full
+```
+
+For a quick pipeline check, use `configs/adaptive_upfront_validation.json` with a
+new output folder. The main run contains 43,200 evaluations (50 outbreak trials
+per setting) and is estimated at about 5.5 hours of active computation. It
+automatically produces paired comparisons, containment checks, and crossover
+figures. The original larger design is preserved in
+`configs/adaptive_upfront_200_trials.json`.
+
 ## Datasets
 
 | Dataset | Nodes | Edges | Local folder |

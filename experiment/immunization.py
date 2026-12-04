@@ -25,7 +25,8 @@ def estimate_cib(model, candidates, immunized=(), state=None, samples=100,
         raise ValueError('samples must be positive')
     blocked = set(immunized)
     candidates = sorted(candidates, key=node_key)
-    if not set(candidates) <= set(model.nodes) - blocked - (state.infected if state else set()):
+    candidate_set = set(candidates)
+    if not candidate_set <= set(model.nodes) - blocked - (state.infected if state else set()):
         raise ValueError('CIB candidates must be susceptible and non-immunized')
     rng = np.random.default_rng(seed)
     scores = dict.fromkeys(candidates, 0.0)
@@ -34,8 +35,10 @@ def estimate_cib(model, candidates, immunized=(), state=None, samples=100,
         sources = (sample_seeds(model, rng, seed_count, seed_distribution, activities)
                    if state is None else None)
         initial = model.initial(sources, blocked) if state is None else state
-        baseline = len(model.finish(initial, blocked, live).infected)
-        for v in candidates:
+        baseline_state = model.finish(initial, blocked, live)
+        baseline = len(baseline_state.infected)
+        # A node outside the baseline cascade has exactly zero benefit.
+        for v in candidate_set & baseline_state.infected:
             protected = blocked | {v}
             initial = model.initial(sources, protected) if state is None else state
             scores[v] += (baseline - len(model.finish(initial, protected, live).infected)) / samples
@@ -47,6 +50,44 @@ def local_benefit(model, candidates, state):
     probabilities = dict(zip(model.arcs, model.probabilities))
     return {v: 1 - np.prod([1 - probabilities.get((u, v), 0)
                             for u in state.frontier]) for v in candidates}
+
+
+def modified_immunization_gain(model, candidates, state, immunized=()):
+    """Shang et al. MIG (Eqs. 6-8), adapted to this model's p_uv.
+
+    AP(v) is the chance v is active for the next transmission opportunity:
+    one for the current infectious frontier, zero for earlier infected nodes,
+    and 1-prod(1-p_uv) for susceptible nodes exposed by that frontier.
+    MIG(i) sums the reduction in each susceptible neighbor j's infection risk
+    when i is immunized. The paper's community-based p_uv is replaced by the
+    common activity-dependent p_uv used by every strategy here.
+    """
+    blocked = set(immunized)
+    susceptible = set(model.nodes) - state.infected - blocked
+    if not set(candidates) <= susceptible:
+        raise ValueError('MIG candidates must be susceptible and non-immunized')
+    probabilities = dict(zip(model.arcs, model.probabilities))
+    activation = {}
+    for v in model.nodes:
+        if v in state.frontier:
+            activation[v] = 1.0
+        elif v in state.infected or v in blocked:
+            activation[v] = 0.0
+        else:
+            activation[v] = 1 - np.prod([1 - probabilities[(u, v)]
+                                          for u in model.graph.neighbors(v)
+                                          if u in state.frontier])
+    scores = {}
+    for i in candidates:
+        gain = 0.0
+        for j in model.graph.neighbors(i):
+            if j not in susceptible:
+                continue
+            other_failure = np.prod([1 - activation[v] * probabilities[(v, j)]
+                                     for v in model.graph.neighbors(j) if v != i])
+            gain += activation[i] * probabilities[(i, j)] * other_failure
+        scores[i] = float(gain)
+    return scores
 
 
 def choose(scores):
