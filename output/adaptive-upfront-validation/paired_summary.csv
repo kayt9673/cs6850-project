@@ -1,0 +1,76 @@
+network,activity,activity_replicate,beta,budget,treatment,control,subgroup,paired_outbreaks,mean_infected_treatment,mean_infected_control,mean_delta_pp,ci95_low_pp,ci95_high_pp,wins,ties,losses,mean_delta_immunized
+football,negative_binomial,0,0.3,1,adaptive_cib,adaptive_mig,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,adaptive_mig,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,adaptive_mig,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_ar,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_ar,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_ar,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_cib,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_cib,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_cib,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_mig,upfront_ar,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_mig,upfront_ar,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_mig,upfront_ar,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_mig,upfront_cib,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_mig,upfront_cib,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,1,adaptive_mig,upfront_cib,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,6,adaptive_cib,adaptive_mig,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,6,adaptive_cib,adaptive_mig,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,6,adaptive_cib,adaptive_mig,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_ar,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-4.5
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_ar,depth 0,1,1.0,1.0,0.0,,,0,1,0,-5.0
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_ar,depth 1,1,2.0,2.0,0.0,,,0,1,0,-4.0
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_cib,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-4.5
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_cib,depth 0,1,1.0,1.0,0.0,,,0,1,0,-5.0
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_cib,depth 1,1,2.0,2.0,0.0,,,0,1,0,-4.0
+football,negative_binomial,0,0.3,6,adaptive_mig,upfront_ar,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-4.5
+football,negative_binomial,0,0.3,6,adaptive_mig,upfront_ar,depth 0,1,1.0,1.0,0.0,,,0,1,0,-5.0
+football,negative_binomial,0,0.3,6,adaptive_mig,upfront_ar,depth 1,1,2.0,2.0,0.0,,,0,1,0,-4.0
+football,negative_binomial,0,0.3,6,adaptive_mig,upfront_cib,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-4.5
+football,negative_binomial,0,0.3,6,adaptive_mig,upfront_cib,depth 0,1,1.0,1.0,0.0,,,0,1,0,-5.0
+football,negative_binomial,0,0.3,6,adaptive_mig,upfront_cib,depth 1,1,2.0,2.0,0.0,,,0,1,0,-4.0
+football,negative_binomial,0,0.3,12,adaptive_cib,adaptive_mig,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.3,12,adaptive_cib,adaptive_mig,depth 0,1,1.0,1.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,12,adaptive_cib,adaptive_mig,depth 1,1,2.0,2.0,0.0,,,0,1,0,0.0
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_ar,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-10.5
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_ar,depth 0,1,1.0,1.0,0.0,,,0,1,0,-11.0
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_ar,depth 1,1,2.0,2.0,0.0,,,0,1,0,-10.0
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_cib,All,2,1.5,1.0,0.43478260869565216,-5.0895652173913035,5.959130434782608,0,1,1,-10.5
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_cib,depth 0,1,1.0,1.0,0.0,,,0,1,0,-11.0
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_cib,depth 1,1,2.0,1.0,0.8695652173913043,,,0,0,1,-10.0
+football,negative_binomial,0,0.3,12,adaptive_mig,upfront_ar,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-10.5
+football,negative_binomial,0,0.3,12,adaptive_mig,upfront_ar,depth 0,1,1.0,1.0,0.0,,,0,1,0,-11.0
+football,negative_binomial,0,0.3,12,adaptive_mig,upfront_ar,depth 1,1,2.0,2.0,0.0,,,0,1,0,-10.0
+football,negative_binomial,0,0.3,12,adaptive_mig,upfront_cib,All,2,1.5,1.0,0.43478260869565216,-5.0895652173913035,5.959130434782608,0,1,1,-10.5
+football,negative_binomial,0,0.3,12,adaptive_mig,upfront_cib,depth 0,1,1.0,1.0,0.0,,,0,1,0,-11.0
+football,negative_binomial,0,0.3,12,adaptive_mig,upfront_cib,depth 1,1,2.0,1.0,0.8695652173913043,,,0,0,1,-10.0
+football,negative_binomial,0,0.9,1,adaptive_cib,adaptive_mig,All,2,50.5,98.0,-41.30434782608695,-555.0686956521739,472.46,2,0,0,0.0
+football,negative_binomial,0,0.9,1,adaptive_cib,adaptive_mig,depth 10+,2,50.5,98.0,-41.30434782608695,-555.0686956521739,472.46,2,0,0,0.0
+football,negative_binomial,0,0.9,1,adaptive_cib,upfront_ar,All,2,50.5,97.5,-40.869565217391305,-560.1582608695651,478.4191304347825,1,1,0,0.0
+football,negative_binomial,0,0.9,1,adaptive_cib,upfront_ar,depth 10+,2,50.5,97.5,-40.869565217391305,-560.1582608695651,478.4191304347825,1,1,0,0.0
+football,negative_binomial,0,0.9,1,adaptive_cib,upfront_cib,All,2,50.5,50.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.9,1,adaptive_cib,upfront_cib,depth 10+,2,50.5,50.5,0.0,0.0,0.0,0,2,0,0.0
+football,negative_binomial,0,0.9,1,adaptive_mig,upfront_ar,All,2,98.0,97.5,0.43478260869565216,-5.0895652173913035,5.959130434782608,0,1,1,0.0
+football,negative_binomial,0,0.9,1,adaptive_mig,upfront_ar,depth 10+,2,98.0,97.5,0.43478260869565216,-5.0895652173913035,5.959130434782608,0,1,1,0.0
+football,negative_binomial,0,0.9,1,adaptive_mig,upfront_cib,All,2,98.0,50.5,41.30434782608695,-472.46,555.0686956521739,0,0,2,0.0
+football,negative_binomial,0,0.9,1,adaptive_mig,upfront_cib,depth 10+,2,98.0,50.5,41.30434782608695,-472.46,555.0686956521739,0,0,2,0.0
+football,negative_binomial,0,0.9,6,adaptive_cib,adaptive_mig,All,2,5.5,89.5,-73.04347826086956,-95.1408695652174,-50.94608695652173,2,0,0,-3.5
+football,negative_binomial,0,0.9,6,adaptive_cib,adaptive_mig,depth 10+,2,5.5,89.5,-73.04347826086956,-95.1408695652174,-50.94608695652173,2,0,0,-3.5
+football,negative_binomial,0,0.9,6,adaptive_cib,upfront_ar,All,2,5.5,87.5,-71.30434782608695,-115.49913043478261,-27.109565217391292,2,0,0,-3.5
+football,negative_binomial,0,0.9,6,adaptive_cib,upfront_ar,depth 10+,2,5.5,87.5,-71.30434782608695,-115.49913043478261,-27.109565217391292,2,0,0,-3.5
+football,negative_binomial,0,0.9,6,adaptive_cib,upfront_cib,All,2,5.5,48.0,-36.95652173913044,-506.5260869565217,432.6130434782608,1,1,0,-3.5
+football,negative_binomial,0,0.9,6,adaptive_cib,upfront_cib,depth 10+,2,5.5,48.0,-36.95652173913044,-506.5260869565217,432.6130434782608,1,1,0,-3.5
+football,negative_binomial,0,0.9,6,adaptive_mig,upfront_ar,All,2,89.5,87.5,1.7391304347826086,-64.55304347826086,68.03130434782608,1,0,1,0.0
+football,negative_binomial,0,0.9,6,adaptive_mig,upfront_ar,depth 10+,2,89.5,87.5,1.7391304347826086,-64.55304347826086,68.03130434782608,1,0,1,0.0
+football,negative_binomial,0,0.9,6,adaptive_mig,upfront_cib,All,2,89.5,48.0,36.08695652173913,-455.5799999999999,527.7539130434782,1,0,1,0.0
+football,negative_binomial,0,0.9,6,adaptive_mig,upfront_cib,depth 10+,2,89.5,48.0,36.08695652173913,-455.5799999999999,527.7539130434782,1,0,1,0.0
+football,negative_binomial,0,0.9,12,adaptive_cib,adaptive_mig,All,2,5.5,78.0,-63.04347826086956,-112.76260869565218,-13.324347826086942,2,0,0,-9.5
+football,negative_binomial,0,0.9,12,adaptive_cib,adaptive_mig,depth 10+,2,5.5,78.0,-63.04347826086956,-112.76260869565218,-13.324347826086942,2,0,0,-9.5
+football,negative_binomial,0,0.9,12,adaptive_cib,upfront_ar,All,2,5.5,78.5,-63.47826086956522,-151.86782608695654,24.911304347826103,2,0,0,-9.5
+football,negative_binomial,0,0.9,12,adaptive_cib,upfront_ar,depth 10+,2,5.5,78.5,-63.47826086956522,-151.86782608695654,24.911304347826103,2,0,0,-9.5
+football,negative_binomial,0,0.9,12,adaptive_cib,upfront_cib,All,2,5.5,1.0,3.9130434782608696,-45.80608695652174,53.632173913043474,0,1,1,-9.5
+football,negative_binomial,0,0.9,12,adaptive_cib,upfront_cib,depth 10+,2,5.5,1.0,3.9130434782608696,-45.80608695652174,53.632173913043474,0,1,1,-9.5
+football,negative_binomial,0,0.9,12,adaptive_mig,upfront_ar,All,2,78.0,78.5,-0.43478260869565233,-138.54347826086953,137.67391304347822,1,0,1,0.0
+football,negative_binomial,0,0.9,12,adaptive_mig,upfront_ar,depth 10+,2,78.0,78.5,-0.43478260869565233,-138.54347826086953,137.67391304347822,1,0,1,0.0
+football,negative_binomial,0,0.9,12,adaptive_mig,upfront_cib,All,2,78.0,1.0,66.95652173913044,66.95652173913044,66.95652173913044,0,0,2,0.0
+football,negative_binomial,0,0.9,12,adaptive_mig,upfront_cib,depth 10+,2,78.0,1.0,66.95652173913044,66.95652173913044,66.95652173913044,0,0,2,0.0

@@ -1,0 +1,7 @@
+network,activity,activity_replicate,beta,budget,treatment,control,subgroup,paired_outbreaks,mean_infected_treatment,mean_infected_control,mean_delta_pp,ci95_low_pp,ci95_high_pp,wins,ties,losses,mean_delta_immunized,direction,interval_excludes_zero
+football,negative_binomial,0,0.3,1,adaptive_cib,upfront_cib,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,0.0,tie,False
+football,negative_binomial,0,0.3,6,adaptive_cib,upfront_cib,All,2,1.5,1.5,0.0,0.0,0.0,0,2,0,-4.5,tie,False
+football,negative_binomial,0,0.3,12,adaptive_cib,upfront_cib,All,2,1.5,1.0,0.43478260869565216,-5.0895652173913035,5.959130434782608,0,1,1,-10.5,upfront,False
+football,negative_binomial,0,0.9,1,adaptive_cib,upfront_cib,All,2,50.5,50.5,0.0,0.0,0.0,0,2,0,0.0,tie,False
+football,negative_binomial,0,0.9,6,adaptive_cib,upfront_cib,All,2,5.5,48.0,-36.95652173913044,-506.5260869565217,432.6130434782608,1,1,0,-3.5,adaptive,False
+football,negative_binomial,0,0.9,12,adaptive_cib,upfront_cib,All,2,5.5,1.0,3.9130434782608696,-45.80608695652174,53.632173913043474,0,1,1,-9.5,upfront,False

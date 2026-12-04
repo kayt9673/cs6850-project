@@ -1,0 +1,70 @@
+{
+  "config": {
+    "datasets": [
+      {
+        "name": "football",
+        "path": "data/football/edges.csv",
+        "nodes_path": "data/football/nodes.csv"
+      }
+    ],
+    "seed": 20261201,
+    "activities": [
+      "exponential",
+      "power_law",
+      "negative_binomial"
+    ],
+    "activity_replicates": 3,
+    "activity_floor": 0.45,
+    "betas": [
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budgets": [
+      1,
+      2,
+      4,
+      6,
+      9,
+      12
+    ],
+    "methods": [
+      "upfront_cib",
+      "adaptive_cib",
+      "adaptive_mig",
+      "upfront_ar"
+    ],
+    "mc_samples": 300,
+    "trials": 1,
+    "per_step": 1,
+    "mig_threshold": 0.0,
+    "checkpoint_rows": 12
+  },
+  "python": "3.11.15",
+  "versions": {
+    "numpy": "2.4.4",
+    "networkx": "3.6.1",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.8"
+  },
+  "inputs": {
+    "data/football/edges.csv": "be3fe7475c447941ad6444a74ff80b03dfef463bc16d08221c3d0465be5c790c",
+    "data/football/nodes.csv": "79bf6210d50e44f215cedd0756d062f749a4d7993d5a9e22c924905b1918fcf2"
+  },
+  "code": {
+    "__init__.py": "93b291971fd8bc3455dd0ae8fdff26075f047323f1aeb697c5db13d9c653ae06",
+    "adaptive_upfront.py": "1e7207bda2aa88323ccada643844ac49a123bf3eebcce668af10ba9a700a8526",
+    "allocation.py": "577901870fada2b7f26a0152564f930e0a1de3a8a093a163b10d973fa52fda68",
+    "allocation_reporting.py": "c2a111e740ddf9f4fd1f46775dc96fc3fe67b8990918c312d45f4df0eb849c39",
+    "diffusion.py": "14c2e75d8b5033d6d4de48ad9c8bdd045830d3a773b6a221ac3e3bcb7a81f16f",
+    "experiments.py": "ad62a0e07ba2cb65bb999b103515d1bdc6bbbde6d8b6bcc20e84ff260bf2bdb2",
+    "immunization.py": "f182a075bf150077ce2e82cd07eb6cc549087f89f16d045643961edbc9af814c",
+    "network.py": "d9fbabedd95de65a5fb62bc4d94fc1214bbb4af0d0485a7319759fb4d31a7173",
+    "prepare_datasets.py": "ecb2e3117763a99d6568c2c4fcdeba8e44a6760bd9fa37b354f5da8b2d827884",
+    "ranking.py": "d1b7fcec4c6c4d4403096945847780b10a1176ce55dc796f717e9314575cb2c3",
+    "reporting.py": "8687c4a486f749f042ca69267327216bba947b20e443e1b7c0fc27316f8380d7",
+    "run_support.py": "6259ae5a0d6a35db0c072b9ef663432604d2b5fcd41998d56e7a1749af740e9b"
+  },
+  "experiment": "adaptive_upfront_v1"
+}

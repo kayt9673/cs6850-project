@@ -1,0 +1,10 @@
+{
+  "benchmark_evaluations": 864,
+  "benchmark_unique_scenarios": 36,
+  "benchmark_recorded_compute_seconds": 396.3365255910903,
+  "benchmark_process_wall_seconds": 801.64,
+  "benchmark_process_cpu_seconds": 395.9,
+  "scale_to_full": 200.0,
+  "estimated_full_active_compute_hours": 22.018695866171683,
+  "caveat": "Only one scenario per activity-realization/beta setting. This is a rough active-compute estimate, not a wall-time guarantee. Observed process wall time included roughly 405 seconds beyond the recorded evaluation time; its cause was not established. Sleep, pauses, competing work, and reporting can add elapsed time."
+}

@@ -1,0 +1,10 @@
+{
+  "evaluations": 48,
+  "unique_outbreaks": 4,
+  "recorded_compute_seconds": 2.0383177055045962,
+  "mean_untreated_infected": 50.25,
+  "fraction_spreading": 0.75,
+  "fraction_4plus_waves": 0.5,
+  "fraction_10plus_waves": 0.5,
+  "b1_identity_checked": true
+}

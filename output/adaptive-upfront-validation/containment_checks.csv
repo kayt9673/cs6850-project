@@ -1,0 +1,9 @@
+network,activity,activity_replicate,beta,budget,method,eligible_trials,mean_infected,failed_to_contain
+football,negative_binomial,0,0.3,12,adaptive_cib,2,1.5,1
+football,negative_binomial,0,0.3,12,adaptive_mig,2,1.5,1
+football,negative_binomial,0,0.3,12,upfront_ar,2,1.5,1
+football,negative_binomial,0,0.3,12,upfront_cib,2,1.0,0
+football,negative_binomial,0,0.9,12,adaptive_cib,2,5.5,1
+football,negative_binomial,0,0.9,12,adaptive_mig,2,78.0,2
+football,negative_binomial,0,0.9,12,upfront_ar,2,78.5,2
+football,negative_binomial,0,0.9,12,upfront_cib,2,1.0,0
