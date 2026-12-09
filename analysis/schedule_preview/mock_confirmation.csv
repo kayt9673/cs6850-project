@@ -1,0 +1,8 @@
+strategy,mean_infected,mean_immunized,data_kind
+Static CIB,16.8,6.0,MOCK
+Immediate CIB,12.8,6.0,MOCK
+Uniform,14.1,4.2,MOCK
+Linear front-loaded,12.0,4.8,MOCK
+Exponential front-loaded,11.3,5.1,MOCK
+Initial + reserve,11.6,5.4,MOCK
+Two-batch,13.1,4.7,MOCK

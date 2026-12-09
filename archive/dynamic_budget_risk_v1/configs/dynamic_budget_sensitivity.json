@@ -1,0 +1,42 @@
+{
+  "datasets": [
+    {
+      "name": "football",
+      "path": "data/football/edges.csv",
+      "nodes_path": "data/football/nodes.csv"
+    }
+  ],
+  "seed": 20261204,
+  "activities": [
+    "exponential",
+    "power_law",
+    "negative_binomial"
+  ],
+  "activity_replicates": 3,
+  "activity_floors": [
+    0.45
+  ],
+  "betas": [
+    0.5,
+    0.7
+  ],
+  "budgets": [
+    2,
+    6,
+    12
+  ],
+  "rankings": [
+    "cib",
+    "mig"
+  ],
+  "risk_targets": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "mc_samples": 300,
+  "trials": 50,
+  "seed_count": 1,
+  "seed_distribution": "uniform",
+  "checkpoint_rows": 12
+}

@@ -6,6 +6,24 @@ The research question is whether estimating the expected reduction in downstream
 
 Code is in `experiment/`, settings in `configs/`, datasets in `data/`, and tests in `tests/`.
 
+## CIB schedule-allocation experiment
+
+To run on two computers, follow [the family-split instructions](DYNAMIC_BUDGET_DISTRIBUTED.md), including resume, result transfer, and combined reporting.
+
+[Workflow and mock output plots](DYNAMIC_BUDGET_EXPERIMENT.md) describe the revised
+study: static CIB as the pre-outbreak baseline, immediate CIB as a schedule, and
+uniform, linear, exponential, initial-batch-plus-gradual-reserve, and two-batch
+allocation grids, across budget caps of 2, 4, 6, 9, and 12 nodes. Tune on one set of outbreaks and
+confirm frozen winners on fresh trials. All preview performance values are mock.
+
+```bash
+python -m experiment.budget_mock
+```
+
+The guide includes real tuning/confirmation commands and pause/resume behavior.
+The previous risk-threshold runner is preserved in
+[the archive](archive/dynamic_budget_risk_v1/README.md).
+
 ## Datasets
 
 | Dataset | Nodes | Edges | Local folder |

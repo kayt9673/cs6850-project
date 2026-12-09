@@ -1,0 +1,4 @@
+network,activity,activity_replicate,activity_floor,beta,trial,evaluation_seed,untreated_infected,untreated_waves,seed_neighbors,depth_group
+karate,negative_binomial,0,0.45,0.7,0,6438422608511470457,1,0,5,0 waves
+karate,negative_binomial,0,0.45,0.7,1,1980390386812985701,1,0,2,0 waves
+karate,negative_binomial,0,0.45,0.7,2,11173183609857772658,6,3,4,2-3 waves

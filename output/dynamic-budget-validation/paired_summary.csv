@@ -1,0 +1,55 @@
+network,activity,activity_replicate,activity_floor,beta,budget,treatment,control,depth_group,paired_outbreaks,mean_infected_treatment,mean_infected_control,mean_delta_infected,ci95_low,ci95_high,wins,ties,losses,mean_delta_immunized,mean_delta_initial_spend
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,cib_one,All,3,2.6666666666666665,1.0,1.6666666666666667,-5.505,8.838333333333333,0,2,1,-0.3333333333333333,-0.6666666666666666
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,cib_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-0.5,-0.5
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,cib_one,2-3 waves,1,6.0,1.0,5.0,,,0,0,1,0.0,-1.0
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,cib_upfront,All,3,2.6666666666666665,1.0,1.6666666666666667,-5.505,8.838333333333333,0,2,1,-0.3333333333333333,-0.6666666666666666
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,cib_upfront,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-0.5,-0.5
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,cib_upfront,2-3 waves,1,6.0,1.0,5.0,,,0,0,1,0.0,-1.0
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,mig_adaptive_1,All,3,2.6666666666666665,2.0,0.6666666666666666,-2.2020000000000004,3.5353333333333334,0,2,1,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,mig_adaptive_1,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_adaptive_1,mig_adaptive_1,2-3 waves,1,6.0,4.0,2.0,,,0,0,1,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_one,mig_one,All,3,1.0,1.0,0.0,0.0,0.0,0,3,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_one,mig_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_one,mig_one,2-3 waves,1,1.0,1.0,0.0,,,0,1,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_upfront,cib_one,All,3,1.0,1.0,0.0,0.0,0.0,0,3,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_upfront,cib_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_upfront,cib_one,2-3 waves,1,1.0,1.0,0.0,,,0,1,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_upfront,mig_upfront,All,3,1.0,1.0,0.0,0.0,0.0,0,3,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_upfront,mig_upfront,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,cib_upfront,mig_upfront,2-3 waves,1,1.0,1.0,0.0,,,0,1,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,mig_adaptive_1,mig_one,All,3,2.0,1.0,1.0,-3.303,5.303,0,2,1,-0.3333333333333333,-0.6666666666666666
+karate,negative_binomial,0,0.45,0.7,1,mig_adaptive_1,mig_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-0.5,-0.5
+karate,negative_binomial,0,0.45,0.7,1,mig_adaptive_1,mig_one,2-3 waves,1,4.0,1.0,3.0,,,0,0,1,0.0,-1.0
+karate,negative_binomial,0,0.45,0.7,1,mig_adaptive_1,mig_upfront,All,3,2.0,1.0,1.0,-3.303,5.303,0,2,1,-0.3333333333333333,-0.6666666666666666
+karate,negative_binomial,0,0.45,0.7,1,mig_adaptive_1,mig_upfront,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-0.5,-0.5
+karate,negative_binomial,0,0.45,0.7,1,mig_adaptive_1,mig_upfront,2-3 waves,1,4.0,1.0,3.0,,,0,0,1,0.0,-1.0
+karate,negative_binomial,0,0.45,0.7,1,mig_upfront,mig_one,All,3,1.0,1.0,0.0,0.0,0.0,0,3,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,mig_upfront,mig_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,1,mig_upfront,mig_one,2-3 waves,1,1.0,1.0,0.0,,,0,1,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,cib_one,All,3,1.6666666666666667,2.0,-0.3333333333333333,-1.7676666666666667,1.1010000000000002,1,2,0,0.0,-0.3333333333333333
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,cib_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,cib_one,2-3 waves,1,3.0,4.0,-1.0,,,1,0,0,0.0,-1.0
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,cib_upfront,All,3,1.6666666666666667,1.0,0.6666666666666666,-2.2020000000000004,3.5353333333333334,0,2,1,-1.3333333333333333,-2.3333333333333335
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,cib_upfront,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-2.0,-2.0
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,cib_upfront,2-3 waves,1,3.0,1.0,2.0,,,0,0,1,0.0,-3.0
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,mig_adaptive_1,All,3,1.6666666666666667,1.6666666666666667,0.0,0.0,0.0,0,3,0,0.3333333333333333,0.3333333333333333
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,mig_adaptive_1,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.5,0.5
+karate,negative_binomial,0,0.45,0.7,3,cib_adaptive_1,mig_adaptive_1,2-3 waves,1,3.0,3.0,0.0,,,0,1,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,3,cib_one,mig_one,All,3,2.0,1.0,1.0,-3.303,5.303,0,2,1,0.6666666666666666,0.0
+karate,negative_binomial,0,0.45,0.7,3,cib_one,mig_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,3,cib_one,mig_one,2-3 waves,1,4.0,1.0,3.0,,,0,0,1,2.0,0.0
+karate,negative_binomial,0,0.45,0.7,3,cib_upfront,cib_one,All,3,1.0,2.0,-1.0,-5.303,3.303,1,2,0,1.3333333333333333,2.0
+karate,negative_binomial,0,0.45,0.7,3,cib_upfront,cib_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,2.0,2.0
+karate,negative_binomial,0,0.45,0.7,3,cib_upfront,cib_one,2-3 waves,1,1.0,4.0,-3.0,,,1,0,0,0.0,2.0
+karate,negative_binomial,0,0.45,0.7,3,cib_upfront,mig_upfront,All,3,1.0,1.0,0.0,0.0,0.0,0,3,0,0.3333333333333333,0.3333333333333333
+karate,negative_binomial,0,0.45,0.7,3,cib_upfront,mig_upfront,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,0.5,0.5
+karate,negative_binomial,0,0.45,0.7,3,cib_upfront,mig_upfront,2-3 waves,1,1.0,1.0,0.0,,,0,1,0,0.0,0.0
+karate,negative_binomial,0,0.45,0.7,3,mig_adaptive_1,mig_one,All,3,1.6666666666666667,1.0,0.6666666666666666,-2.2020000000000004,3.5353333333333334,0,2,1,0.3333333333333333,-0.6666666666666666
+karate,negative_binomial,0,0.45,0.7,3,mig_adaptive_1,mig_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-0.5,-0.5
+karate,negative_binomial,0,0.45,0.7,3,mig_adaptive_1,mig_one,2-3 waves,1,3.0,1.0,2.0,,,0,0,1,2.0,-1.0
+karate,negative_binomial,0,0.45,0.7,3,mig_adaptive_1,mig_upfront,All,3,1.6666666666666667,1.0,0.6666666666666666,-2.2020000000000004,3.5353333333333334,0,2,1,-1.3333333333333333,-2.3333333333333335
+karate,negative_binomial,0,0.45,0.7,3,mig_adaptive_1,mig_upfront,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,-2.0,-2.0
+karate,negative_binomial,0,0.45,0.7,3,mig_adaptive_1,mig_upfront,2-3 waves,1,3.0,1.0,2.0,,,0,0,1,0.0,-3.0
+karate,negative_binomial,0,0.45,0.7,3,mig_upfront,mig_one,All,3,1.0,1.0,0.0,0.0,0.0,0,3,0,1.6666666666666667,1.6666666666666667
+karate,negative_binomial,0,0.45,0.7,3,mig_upfront,mig_one,0 waves,2,1.0,1.0,0.0,0.0,0.0,0,2,0,1.5,1.5
+karate,negative_binomial,0,0.45,0.7,3,mig_upfront,mig_one,2-3 waves,1,1.0,1.0,0.0,,,0,1,0,2.0,2.0

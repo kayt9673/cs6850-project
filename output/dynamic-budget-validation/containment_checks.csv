@@ -1,0 +1,13 @@
+network,activity,activity_replicate,activity_floor,beta,budget,trial,strategy,seed_neighbors,containment_feasible,missed_feasible_containment,infected
+karate,negative_binomial,0,0.45,0.7,1,0,cib_upfront,5,False,False,1
+karate,negative_binomial,0,0.45,0.7,1,0,mig_upfront,5,False,False,1
+karate,negative_binomial,0,0.45,0.7,3,0,cib_upfront,5,False,False,1
+karate,negative_binomial,0,0.45,0.7,3,0,mig_upfront,5,False,False,1
+karate,negative_binomial,0,0.45,0.7,1,1,cib_upfront,2,False,False,1
+karate,negative_binomial,0,0.45,0.7,1,1,mig_upfront,2,False,False,1
+karate,negative_binomial,0,0.45,0.7,3,1,cib_upfront,2,True,False,1
+karate,negative_binomial,0,0.45,0.7,3,1,mig_upfront,2,True,False,1
+karate,negative_binomial,0,0.45,0.7,1,2,cib_upfront,4,False,False,1
+karate,negative_binomial,0,0.45,0.7,1,2,mig_upfront,4,False,False,1
+karate,negative_binomial,0,0.45,0.7,3,2,cib_upfront,4,False,False,1
+karate,negative_binomial,0,0.45,0.7,3,2,mig_upfront,4,False,False,1

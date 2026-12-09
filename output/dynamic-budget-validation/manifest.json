@@ -1,0 +1,66 @@
+{
+  "config": {
+    "datasets": [
+      {
+        "name": "karate",
+        "path": "data/karate/edges.csv",
+        "nodes_path": "data/karate/nodes.csv"
+      }
+    ],
+    "seed": 20261204,
+    "activities": [
+      "negative_binomial"
+    ],
+    "activity_replicates": 1,
+    "activity_floors": [
+      0.45
+    ],
+    "betas": [
+      0.7
+    ],
+    "budgets": [
+      1,
+      3
+    ],
+    "rankings": [
+      "cib",
+      "mig"
+    ],
+    "risk_targets": [
+      1.0
+    ],
+    "mc_samples": 5,
+    "trials": 3,
+    "seed_count": 1,
+    "seed_distribution": "uniform",
+    "checkpoint_rows": 12
+  },
+  "python": "3.11.15",
+  "versions": {
+    "numpy": "2.4.4",
+    "networkx": "3.6.1",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.8"
+  },
+  "inputs": {
+    "data/karate/edges.csv": "e185e9bb38dba35931342af0a29c13d17a6967465d31b595f1dcebd2717db76f",
+    "data/karate/nodes.csv": "d0b3dd53d691cc14673f3aaeb8d4bf13b60a22ff7537bb96d9649a0a6b5b223d"
+  },
+  "code": {
+    "__init__.py": "93b291971fd8bc3455dd0ae8fdff26075f047323f1aeb697c5db13d9c653ae06",
+    "budget_experiment.py": "09dd98aef9b11bfe38a304b5a6fbf349564efb854a1beb6ec0d5cd66155809f7",
+    "budget_policy.py": "484a26d9790a95c6a12c3012de709955ce2bfe4b45a67673cee825be5e9cdf86",
+    "budget_reporting.py": "435637bf708a8ccd212cc4b355421743910259046287f9c45206b24e4d99340e",
+    "diffusion.py": "14c2e75d8b5033d6d4de48ad9c8bdd045830d3a773b6a221ac3e3bcb7a81f16f",
+    "experiments.py": "771db2ebaa776b3f5cbaefa630f079adf626466a44f5fa5871be51b65d685bcd",
+    "immunization.py": "92a5d3cf000055f8ffda1fa6e1f3e659ebbf097c99722b5c2e0e46a00511b418",
+    "network.py": "d9fbabedd95de65a5fb62bc4d94fc1214bbb4af0d0485a7319759fb4d31a7173",
+    "prepare_datasets.py": "ecb2e3117763a99d6568c2c4fcdeba8e44a6760bd9fa37b354f5da8b2d827884",
+    "ranking.py": "d1b7fcec4c6c4d4403096945847780b10a1176ce55dc796f717e9314575cb2c3",
+    "reporting.py": "5be128967f2108941ff76e64801952f15f8caa5af2c8f1c680105b3ee9d94763",
+    "research_analysis.py": "ebe00a485b18ed3022306ac8b7642e566537081f6cafbb22d24d19ee6af30f33",
+    "sustained_dynamic.py": "eb97af6a2ea2450ae6cf5ba241e42f6b2eac4005e701023cea2842328cf947f7",
+    "sustained_reporting.py": "19c796fed9640f8b209bb84e28524ae44c7ad4f1495f9c1c37345de683d617ad"
+  },
+  "experiment": "dynamic_budget_v1"
+}
