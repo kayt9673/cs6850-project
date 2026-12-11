@@ -10,6 +10,8 @@ Code is in `experiment/`, settings in `configs/`, datasets in `data/`, and tests
 
 To run on two computers, follow [the family-split instructions](DYNAMIC_BUDGET_DISTRIBUTED.md), including resume, result transfer, and combined reporting.
 
+The default schedule configs target roughly ten hours per computer using 15 tuning and 60 confirmation outbreaks per condition. All schedule parameters and conditions remain included, with 300 Monte Carlo samples per CIB decision. This reduces statistical precision; see the guide for timing estimates and research implications.
+
 [Workflow and mock output plots](DYNAMIC_BUDGET_EXPERIMENT.md) describe the revised
 study: static CIB as the pre-outbreak baseline, immediate CIB as a schedule, and
 uniform, linear, exponential, initial-batch-plus-gradual-reserve, and two-batch

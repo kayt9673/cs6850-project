@@ -120,6 +120,22 @@ family winners, and evaluate them on fresh trials. Repeat the same process at
 B=2, 4, 9, and 12. The best parameters may differ across budgets. We do not select a
 winning budget: the question is how best to allocate each given resource cap.
 
+## Shorter replication plan
+
+To target roughly ten hours per computer, the current defaults reduce tuning
+from **50 to 15** outbreaks and confirmation from **200 to 60** outbreaks per
+activity realization/beta. Every schedule family, parameter combination, budget,
+activity realization and transmission condition remains included. CIB still uses
+**300 Monte Carlo samples**; five static plans remain in each setting.
+
+The tradeoff is noisier schedule selection and less precise confirmation, not
+reduced search coverage or a different node-ranking algorithm. For independent
+outbreak comparisons, standard errors may be about 1.83 times larger than under
+200 confirmation trials, assuming similar variance. Static comparisons still
+have five planning replicates and should be interpreted at that level.
+See the [distributed-run guide](DYNAMIC_BUDGET_DISTRIBUTED.md#runtime-target-and-research-tradeoff)
+for the timing assumptions and instructions for replacing old configurations.
+
 ## Proposed experiment workflow
 
 ### 1. Establish the outbreak regime and comparison units
@@ -146,12 +162,12 @@ across beta, budget, and the two evaluation stages.
 
 ### 2. Tune every schedule family
 
-Run **50 paired outbreaks per activity realization and beta** for every distinct
-schedule at each budget. This is 900 unique tuning scenarios and **172,800 method
+Run **15 paired outbreaks per activity realization and beta** for every distinct
+schedule at each budget. This is 270 unique tuning scenarios and **51,840 method
 evaluations**, including static.
 
 Static uses five independently seeded plans per activity realization/beta/budget;
-each plan is reused on ten tuning trials. Immediate and scheduled CIB plan for
+each plan is reused on three tuning trials. Immediate and scheduled CIB plan for
 each observed outbreak. This retains the original five-plan static design.
 
 Plot performance across the parameter grid for each family. Keep activity
@@ -176,14 +192,14 @@ uses only tuning data; confirmation verifies the frozen file against those data.
 
 ### 4. Confirm on fresh outbreak trials
 
-Evaluate static, immediate, and the five selected family winners on **200 new
+Evaluate static, immediate, and the five selected family winners on **60 new
 paired outbreaks per realization and beta**. The overall winner is already one
 of these candidates, so it requires no additional evaluation.
 
-This is 3,600 unique confirmation scenarios and **at most 126,000 evaluations**
+This is 1,080 unique confirmation scenarios and **at most 37,800 evaluations**
 across budgets, fewer when family winners are identical. Use new evaluation and
 planning RNG streams, including five new static plans per setting. Each static
-plan serves 40 confirmation trials. Activities remain the same, so the test
+plan serves 12 confirmation trials. Activities remain the same, so the test
 assesses new outbreaks under those activity realizations; it does not establish
 generalization to unseen networks or activity assignments.
 
@@ -396,11 +412,11 @@ quota and actual spend per dynamic decision, and whether static protected the
 initial seed.
 
 Use `configs/dynamic_budget_validation.json` for a tiny functionality check;
-its results do not answer the research question. The grid is substantially larger
-than the former six-policy experiment. The expanded budgets and two reserve
-families increase tuning evaluations from 64,800 to 172,800 (2.67 times as many),
-and the confirmation upper bound from 54,000 to 126,000. These are evaluation
-counts, not runtime multipliers: early containment and unused reserves affect
-the cost of individual schedules. **The old roughly three-hour estimate does
-not apply.** Benchmark the new design before scheduling the full run; this
-proposal does not claim an end-to-end runtime.
+its results do not answer the research question. The full grid retains 46
+parameter combinations per budget. With 15 tuning and 60 confirmation trials,
+the unsplit run has 51,840 tuning evaluations and at most 37,800 confirmation
+evaluations. The two-computer split repeats some baseline/identical-schedule work;
+its timing projections are **8.4–9.0 hours for A** and **10.0–10.5 hours for B** on
+hardware comparable to the benchmark Mac. These are rough projections, not a
+runtime guarantee; the [distributed guide](DYNAMIC_BUDGET_DISTRIBUTED.md) records
+the assumptions and research tradeoff.

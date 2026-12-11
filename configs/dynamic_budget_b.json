@@ -42,8 +42,8 @@
     1.0,
     2.0
   ],
-  "tune_trials": 50,
-  "confirm_trials": 200,
+  "tune_trials": 15,
+  "confirm_trials": 60,
   "static_plans": 5,
   "mc_samples": 300,
   "checkpoint_rows": 12,

@@ -1,0 +1,18 @@
+{
+  "a": {
+    "tuning_hours": 5.290008257247609,
+    "confirmation_sampled_cost_hours": 3.0862553261721586,
+    "confirmation_immediate_like_cost_hours": 3.756163555623334,
+    "total_sampled_cost_hours": 8.376263583419767,
+    "total_immediate_like_cost_hours": 9.046171812870943,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  },
+  "b": {
+    "tuning_hours": 5.524197445312166,
+    "confirmation_sampled_cost_hours": 4.454388136269972,
+    "confirmation_immediate_like_cost_hours": 4.96016016397416,
+    "total_sampled_cost_hours": 9.978585581582138,
+    "total_immediate_like_cost_hours": 10.484357609286326,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  }
+}
