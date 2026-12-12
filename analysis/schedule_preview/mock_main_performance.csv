@@ -1,0 +1,36 @@
+budget_cap,strategy,mean_infected,data_kind
+2,Uniform family winner,25.0,MOCK
+4,Uniform family winner,19.0,MOCK
+6,Uniform family winner,14.1,MOCK
+9,Uniform family winner,7.5,MOCK
+12,Uniform family winner,4.0,MOCK
+2,Linear family winner,23.0,MOCK
+4,Linear family winner,16.5,MOCK
+6,Linear family winner,12.0,MOCK
+9,Linear family winner,5.0,MOCK
+12,Linear family winner,2.0,MOCK
+2,Exponential family winner,22.0,MOCK
+4,Exponential family winner,15.8,MOCK
+6,Exponential family winner,11.3,MOCK
+9,Exponential family winner,4.3,MOCK
+12,Exponential family winner,1.8,MOCK
+2,Initial + reserve family winner,22.5,MOCK
+4,Initial + reserve family winner,16.0,MOCK
+6,Initial + reserve family winner,11.6,MOCK
+9,Initial + reserve family winner,4.5,MOCK
+12,Initial + reserve family winner,1.5,MOCK
+2,Two-batch family winner,24.0,MOCK
+4,Two-batch family winner,18.5,MOCK
+6,Two-batch family winner,13.1,MOCK
+9,Two-batch family winner,6.5,MOCK
+12,Two-batch family winner,3.0,MOCK
+2,Static CIB,26.0,MOCK
+4,Static CIB,21.0,MOCK
+6,Static CIB,16.8,MOCK
+9,Static CIB,12.3,MOCK
+12,Static CIB,9.0,MOCK
+2,Immediate CIB,24.0,MOCK
+4,Immediate CIB,18.0,MOCK
+6,Immediate CIB,12.8,MOCK
+9,Immediate CIB,4.0,MOCK
+12,Immediate CIB,1.0,MOCK

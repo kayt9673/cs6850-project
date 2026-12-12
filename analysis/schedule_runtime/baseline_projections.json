@@ -1,0 +1,38 @@
+{
+  "a_all": {
+    "tuning_hours": 17.296955486160034,
+    "confirmation_sampled_cost_hours": 9.951112382575198,
+    "confirmation_immediate_like_cost_hours": 12.184139814079117,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  },
+  "a_tune": {
+    "tuning_hours": 17.432674044617823,
+    "confirmation_sampled_cost_hours": 10.023094653407648,
+    "confirmation_immediate_like_cost_hours": 12.17774525107825,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  },
+  "a_confirm": {
+    "tuning_hours": 17.161236927702248,
+    "confirmation_sampled_cost_hours": 9.879130111742748,
+    "confirmation_immediate_like_cost_hours": 12.190534377079985,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  },
+  "b_all": {
+    "tuning_hours": 18.07758611304189,
+    "confirmation_sampled_cost_hours": 14.511555082901245,
+    "confirmation_immediate_like_cost_hours": 16.197461841915203,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  },
+  "b_tune": {
+    "tuning_hours": 16.512715834643284,
+    "confirmation_sampled_cost_hours": 13.729937697900064,
+    "confirmation_immediate_like_cost_hours": 16.18893575791405,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  },
+  "b_confirm": {
+    "tuning_hours": 19.642456391440493,
+    "confirmation_sampled_cost_hours": 15.293172467902423,
+    "confirmation_immediate_like_cost_hours": 16.20598792591636,
+    "static_planning_hours_per_stage": 0.1441737305708557
+  }
+}
