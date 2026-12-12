@@ -1,0 +1,5 @@
+# Matching versions for split schedule experiments. Python 3.11.15
+numpy==2.4.4
+networkx==3.6.1
+pandas==3.0.2
+matplotlib==3.10.8

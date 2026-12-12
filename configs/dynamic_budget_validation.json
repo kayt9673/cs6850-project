@@ -1,0 +1,48 @@
+{
+  "datasets": [
+    {
+      "name": "karate",
+      "path": "data/karate/edges.csv",
+      "nodes_path": "data/karate/nodes.csv"
+    }
+  ],
+  "seed": 20261207,
+  "activities": [
+    "negative_binomial"
+  ],
+  "activity_replicates": 1,
+  "activity_floor": 0.45,
+  "betas": [
+    0.7
+  ],
+  "budgets": [
+    2
+  ],
+  "horizons": [
+    2,
+    3
+  ],
+  "linear_slopes": [
+    -0.8,
+    0.8
+  ],
+  "exponential_rates": [
+    -1.0,
+    1.0
+  ],
+  "tune_trials": 2,
+  "confirm_trials": 2,
+  "static_plans": 1,
+  "mc_samples": 3,
+  "checkpoint_rows": 12,
+  "initial_tail_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "two_pulse_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ]
+}

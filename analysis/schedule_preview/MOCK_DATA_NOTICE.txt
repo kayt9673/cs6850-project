@@ -1,0 +1,1 @@
+All performance values in this folder are invented for layout review. Allocation quotas are computed by the proposed schedule formulas. No outbreak experiment produced these performance values.

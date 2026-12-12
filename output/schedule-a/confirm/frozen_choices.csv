@@ -1,0 +1,16 @@
+budget,label,strategy
+2,overall winner,schedule_2
+2,linear,schedule_1-0-1
+2,exponential,schedule_1-0-0-0-0-1
+4,overall winner,schedule_4
+4,linear,schedule_2-1-1
+4,exponential,schedule_3-0-1
+6,overall winner,schedule_6
+6,linear,schedule_3-2-1
+6,exponential,schedule_5-0-1
+9,overall winner,schedule_9
+9,linear,schedule_5-3-1
+9,exponential,schedule_7-1-1
+12,overall winner,schedule_12
+12,linear,schedule_7-4-1
+12,exponential,schedule_10-1-1
