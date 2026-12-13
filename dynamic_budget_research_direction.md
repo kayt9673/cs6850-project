@@ -22,13 +22,20 @@ and static **13.48**. Delaying expenditure did not improve the overall mean over
 immediate response. At B=12, immediate reaches **1.01** mean infections, close to
 the one-infected-seed lower bound for responsive strategies.
 
-## 2. Selected allocation curves
+## 2. Selected allocation grid
 
-File: [confirm/selected_allocations.png](output/schedule-combined/confirm/selected_allocations.png).
+Recommended file: [confirm/selected_allocations_grid.png](output/schedule-combined/confirm/selected_allocations_grid.png).
+A PDF and the plotted CSV values are saved alongside it.
+
+![Selected integer allocations](output/schedule-combined/confirm/selected_allocations_grid.png)
 
 **What to look for:** How much the selected schedules spend immediately versus
-reserve for later. The curves show planned cumulative allocation, not mean actual
-expenditure: interventions stop when an outbreak ends.
+reserve for later. Each number is the planned number of nodes allocated at that
+decision step; a dot means zero. Color shows the fraction of that budget allocated
+at the step, using one common scale. All panels use steps 0–5, which cover every
+selected allocation. Later planned allocations are zero, although outbreaks can
+continue. This is planned spending, not mean actual expenditure: interventions
+stop when an outbreak ends.
 
 **Brief result:** Selected schedules generally favor substantial early spending.
 At **B=6**, exponential allocates **[5, 0, 1]**: five nodes immediately and one
@@ -37,10 +44,22 @@ gradual reserve allocates **[4, 1, 1]**, and two-batch allocates **[4, 0, 2]**.
 These schedules update their CIB node choices using the observed infection state
 whenever an intervention is scheduled.
 
-**Existing plot issue:** Immediate's curve is invisible because the plotting code
-gives it only one point without a marker. Its actual planned allocation is **100%
-at step 0**. Some other curves overlap because different families selected the
-same integer allocation; this is not independent evidence for separate policies.
+**Why use a grid:** Small integer budgets produce abrupt steps and overlapping
+cumulative curves. The original
+[selected_allocations.png](output/schedule-combined/confirm/selected_allocations.png)
+also hides immediate's allocation because it draws a single point without a
+marker. The grid makes every strategy visible without implying smooth spending
+curves. B=2 and B=4 each contain only four distinct selected allocations across
+the six displayed strategies, including immediate. Identical rows explicitly
+show when family names represent the same policy; they do not add independent
+evidence. Keep this as a supporting figure, alongside the performance results.
+
+Reproduce the replacement figure without rerunning simulations:
+
+```bash
+source ~/.venvs/ml/bin/activate
+python analysis/schedule_results/plot_allocations.py --results output/schedule-combined
+```
 
 ## 3. Parameter-search heatmaps
 
@@ -117,7 +136,7 @@ python analysis/schedule_results/plot_spending.py --results output/schedule-comb
 
 ## Research interpretation
 
-The main performance plot shows whether an allocation helps; the allocation curves
+The main performance plot shows whether an allocation helps; the allocation grid
 explain how it spends. In this tested football-network regime, immediate CIB wins
 the overall tuning selection at every budget and retains the lowest mean infections
 on confirmation. Among delayed schedules, strong early spending generally performs
