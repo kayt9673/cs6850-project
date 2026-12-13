@@ -108,5 +108,68 @@ class SplitTests(unittest.TestCase):
         for bad in [[],['linear','linear'],['unknown']]:
             with self.assertRaises(ValueError):families(dict(full,schedule_families=bad))
 
+    def test_environment_override_records_provenance_and_keeps_validation(self):
+        with tempfile.TemporaryDirectory() as tmp,redirect_stdout(io.StringIO()),patch('experiment.budget_reporting._plots'):
+            root=Path(tmp);c=self.config(root);a,b=self.parts(c)
+            run_part(a,output=root/'a');run_part(b,output=root/'b')
+            # Represent completed runs from before the merger was updated.
+            for part in ('a','b'):
+                for stage in ('tune','confirm'):
+                    file=root/part/stage/'manifest.json';m=json.loads(file.read_text())
+                    m['code']['budget_merge.py']='original-merger-hash'
+                    if part=='a':
+                        m['python']='3.12.4';m['versions']['numpy']='1.26.4'
+                    file.write_text(json.dumps(m))
+            source_files=[p for part in ('a','b') for p in (root/part).rglob('*') if p.is_file()]
+            before={p:p.read_bytes() for p in source_files}
+            with self.assertRaisesRegex(ValueError,'Incompatible versions'):
+                merge(root/'a',root/'b',root/'strict')
+            self.assertFalse((root/'strict').exists())
+            merge(root/'a',root/'b',root/'combined',allow_environment_differences=True)
+            audit=json.loads((root/'combined/merge_provenance.json').read_text())
+            self.assertTrue(audit['allow_environment_differences'])
+            self.assertEqual(len(audit['environment_differences']),2)
+            self.assertEqual(audit['sources'][0]['environments']['tune']['python'],'3.12.4')
+            self.assertEqual(audit['sources'][0]['environments']['confirm']['versions']['numpy'],'1.26.4')
+            self.assertEqual(audit['sources'][1]['environments']['tune'],audit['analysis_environment'])
+            self.assertTrue(all(v>0 for v in audit['shared_evaluations_checked'].values()))
+            self.assertIn('does not establish',(root/'combined/MERGE_NOTES.md').read_text())
+            self.assertEqual(before,{p:p.read_bytes() for p in source_files})
+            for stage in ('tune','confirm'):
+                m,_=read_validated(root/'combined'/stage)
+                self.assertEqual(m['artifact_role'],'merged_analysis')
+                self.assertEqual(m['merge_audit']['analysis_environment'],audit['analysis_environment'])
+            # The override must never bypass source-code, data, coverage,
+            # frozen-selection, snapshot, or shared-outcome validation.
+            def reject(file,change,pattern):
+                original=file.read_bytes()
+                try:
+                    change(file)
+                    with self.assertRaisesRegex(ValueError,pattern):
+                        merge(root/'a',root/'b',root/'bad',allow_environment_differences=True)
+                    self.assertFalse((root/'bad').exists())
+                finally:file.write_bytes(original)
+            def edit_manifest(file,key,subkey):
+                m=json.loads(file.read_text());m[key][subkey]='changed';file.write_text(json.dumps(m))
+            reject(root/'b/confirm/manifest.json',lambda f:edit_manifest(f,'code','diffusion.py'),'source code')
+            reject(root/'b/confirm/manifest.json',lambda f:edit_manifest(f,'inputs',str(root/'edges.csv')),'inputs')
+            def edit_rows(file,truncate=False):
+                raw=read_validated(file.parent)[1]
+                if truncate:raw=raw.iloc[:-1]
+                else:raw.loc[raw.strategy=='static_cib','waves']+=1
+                raw.to_csv(file,index=False)
+            reject(root/'b/confirm/raw.csv',edit_rows,'Shared outcomes disagree')
+            reject(root/'b/confirm/raw.csv',lambda f:edit_rows(f,True),'Incomplete run')
+            reject(root/'b/tune/raw.csv',lambda f:f.write_bytes(f.read_bytes()+b'\n'),'changed after selection')
+            snapshot=next((root/'b/confirm').glob('activities-*.csv'))
+            reject(snapshot,lambda f:f.write_bytes(f.read_bytes()+b'\n'),'snapshots differ')
+            # Even identical changes to BOTH source manifests cannot allow a
+            # different simulation implementation from the analysis checkout.
+            for part in ('a','b'):
+                for stage in ('tune','confirm'):
+                    edit_manifest(root/part/stage/'manifest.json','code','diffusion.py')
+            with self.assertRaisesRegex(ValueError,'simulation/reporting code'):
+                merge(root/'a',root/'b',root/'bad',allow_environment_differences=True)
+
 
 if __name__=='__main__':unittest.main()

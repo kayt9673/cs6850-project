@@ -1,0 +1,21 @@
+budget,label,strategy
+2,overall winner,schedule_2
+2,uniform,schedule_0-0-1-0-0-1
+2,initial_tail,schedule_1-0-0-0-0-1
+2,two_pulse,schedule_1-0-0-0-0-1
+4,overall winner,schedule_4
+4,uniform,schedule_1-1-2
+4,initial_tail,schedule_3-0-1
+4,two_pulse,schedule_3-0-1
+6,overall winner,schedule_6
+6,uniform,schedule_2-2-2
+6,initial_tail,schedule_4-1-1
+6,two_pulse,schedule_4-0-2
+9,overall winner,schedule_9
+9,uniform,schedule_3-3-3
+9,initial_tail,schedule_6-1-2
+9,two_pulse,schedule_6-0-3
+12,overall winner,schedule_12
+12,uniform,schedule_4-4-4
+12,initial_tail,schedule_9-0-1-0-1-1
+12,two_pulse,schedule_9-0-3
