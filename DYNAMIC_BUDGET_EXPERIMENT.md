@@ -386,7 +386,7 @@ From this worktree:
 
 ```bash
 cd /Users/kyledu/Classes/2026/INFO6850/cs6850-dynamic-budget
-source /Users/kyledu/Classes/2025/4782/dora-implementation/code/.venv/bin/activate
+source ~/.venvs/ml/bin/activate
 
 # Regenerate mock plots only; performs no outbreak simulations.
 python -m experiment.budget_mock

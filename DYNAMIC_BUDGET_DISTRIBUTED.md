@@ -118,12 +118,13 @@ python -m pip install -r requirements-schedule.txt
 On the current Mac, activate the existing environment instead:
 
 ```bash
-source /Users/kyledu/Classes/2025/4782/dora-implementation/code/.venv/bin/activate
+source ~/.venvs/ml/bin/activate
 ```
 
 Different operating systems or CPU types are allowed. Matching versions, input
-hashes, code hashes, and shared outcomes are checked; the merger refuses to
-silently pool incompatible runs. The same software versions cannot guarantee
+hashes, code hashes, and shared outcomes are checked by default; the merger refuses to
+silently pool incompatible runs. An explicit environment-difference option for
+completed runs is described below. The same software versions cannot guarantee
 identical numerical behavior on every platform, so shared-outcome validation is
 also necessary.
 
@@ -222,10 +223,10 @@ On A, using the same source and environment:
 python -m experiment.budget_merge --part-a output/schedule-a --part-b output/imported/schedule-b --output output/schedule-combined
 ```
 
-The destination must be new. The merger:
+The destination must be new. By default, the merger:
 
 1. Verifies complete trial/cell coverage, disjoint family assignments covering all
-   five families, identical experimental settings, code, data and package versions.
+   five families, identical experimental settings, source code, data and Python/package versions.
 2. Verifies each confirmation used its frozen tuning selection and that shared
    baseline/schedule outcomes and activity snapshots agree between computers.
 3. Deduplicates shared evaluations, rebuilds the combined tuning selection and
@@ -236,6 +237,37 @@ It writes to a temporary directory first and publishes the final destination
 only after both stages have been validated and processed. Source results are
 preserved. If it rejects a run, address the mismatch or resume an incomplete run;
 do not bypass checks or average conflicting duplicates.
+
+### Completed runs from different Python/package environments
+
+If the only incompatibility is Python/package versions, explicitly opt into
+environment differences. For results already located at `output/schedule-a` and
+`output/schedule-b` on this laptop:
+
+```bash
+python -m experiment.budget_merge --part-a output/schedule-a --part-b output/schedule-b --output output/schedule-combined --allow-environment-differences
+```
+
+This flag permits only environment differences. Complete trial coverage, matching
+experimental settings and inputs, frozen tuning selections, exact equality of
+shared scientific results, and byte-identical activity snapshots are still
+required. Original code hashes must match across all source runs. All code other
+than `budget_merge.py` must also match the analysis checkout; the merger itself
+can be updated after simulations finish. This narrowly scoped exception allows
+an updated merge tool to process completed runs without modifying their manifests.
+
+Each combined stage manifest identifies itself as `merged_analysis` and records
+the analysis environment separately from the original per-stage environments.
+`merge_provenance.json` preserves original and current code hashes, environment
+differences, source file hashes, and counts of shared evaluations checked.
+`MERGE_NOTES.md` summarizes those checks and provides the research caveat:
+agreement on shared evaluations supports combining the results but does not
+prove that every unshared schedule would behave identically in both environments.
+Disclose the differing environments when reporting the research.
+
+The default remains strict. This option does not change simulation/resume checks
+and does not alter the original result folders. If shared results disagree, the
+merge still fails and no final output directory is published.
 
 Useful outputs:
 
@@ -249,6 +281,7 @@ Useful outputs:
 | `tune/selection.json` | Global choices made using tuning data only |
 | `tune/raw.csv`, `confirm/raw.csv` | Complete deduplicated evaluation rows |
 | `merge_provenance.json` | Input hashes, family assignments and source timing totals |
+| `MERGE_NOTES.md` | Validation summary, original/analysis environments and any environment-related research caveat |
 
 Merged folders are analysis outputs; use the original partition folders to
 resume simulations. If source results change, merge again into a new destination.

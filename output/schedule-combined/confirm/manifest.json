@@ -1,0 +1,425 @@
+{
+  "config": {
+    "datasets": [
+      {
+        "name": "football",
+        "path": "data/football/edges.csv",
+        "nodes_path": "data/football/nodes.csv"
+      }
+    ],
+    "seed": 20261207,
+    "activities": [
+      "exponential",
+      "power_law",
+      "negative_binomial"
+    ],
+    "activity_replicates": 3,
+    "activity_floor": 0.45,
+    "betas": [
+      0.5,
+      0.7
+    ],
+    "budgets": [
+      2,
+      4,
+      6,
+      9,
+      12
+    ],
+    "horizons": [
+      3,
+      6,
+      10
+    ],
+    "linear_slopes": [
+      -0.8,
+      -0.4,
+      0.4,
+      0.8
+    ],
+    "exponential_rates": [
+      -2.0,
+      -1.0,
+      1.0,
+      2.0
+    ],
+    "tune_trials": 15,
+    "confirm_trials": 60,
+    "static_plans": 5,
+    "mc_samples": 300,
+    "checkpoint_rows": 12,
+    "initial_tail_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "two_pulse_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  "python": "3.11.15",
+  "versions": {
+    "numpy": "2.4.4",
+    "networkx": "3.6.1",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.8"
+  },
+  "inputs": {
+    "data/football/edges.csv": "be3fe7475c447941ad6444a74ff80b03dfef463bc16d08221c3d0465be5c790c",
+    "data/football/nodes.csv": "79bf6210d50e44f215cedd0756d062f749a4d7993d5a9e22c924905b1918fcf2"
+  },
+  "code": {
+    "__init__.py": "93b291971fd8bc3455dd0ae8fdff26075f047323f1aeb697c5db13d9c653ae06",
+    "budget_experiment.py": "bd9ee3c6baefe2213dd0aaef2603a71f016e10ef3f54a0864d5275a0d004a913",
+    "budget_merge.py": "a27b805d764ea7477b96af3a531be716a28261a5fb533b2987e836b01b647a51",
+    "budget_mock.py": "a0c909b0411882d2b39cdbcbe8705bebc7a4b419129ab002fd2edd2259589323",
+    "budget_policy.py": "5b77e4f95546a02f25c52e383fcb7905b65122bd0e05da64ea70091a9ffdfd88",
+    "budget_reporting.py": "a24c3d02122483f317b46b25cf4f3acdc15d4896a5599a4f75d7fd1e3a3ded05",
+    "budget_split.py": "59656828ce78ad3fb58ee227fa9f1c681204cfb0cfe81e941dbf355008ebfab5",
+    "diffusion.py": "14c2e75d8b5033d6d4de48ad9c8bdd045830d3a773b6a221ac3e3bcb7a81f16f",
+    "experiments.py": "771db2ebaa776b3f5cbaefa630f079adf626466a44f5fa5871be51b65d685bcd",
+    "immunization.py": "92a5d3cf000055f8ffda1fa6e1f3e659ebbf097c99722b5c2e0e46a00511b418",
+    "network.py": "d9fbabedd95de65a5fb62bc4d94fc1214bbb4af0d0485a7319759fb4d31a7173",
+    "prepare_datasets.py": "ecb2e3117763a99d6568c2c4fcdeba8e44a6760bd9fa37b354f5da8b2d827884",
+    "ranking.py": "d1b7fcec4c6c4d4403096945847780b10a1176ce55dc796f717e9314575cb2c3",
+    "reporting.py": "5be128967f2108941ff76e64801952f15f8caa5af2c8f1c680105b3ee9d94763",
+    "research_analysis.py": "ebe00a485b18ed3022306ac8b7642e566537081f6cafbb22d24d19ee6af30f33",
+    "sustained_dynamic.py": "eb97af6a2ea2450ae6cf5ba241e42f6b2eac4005e701023cea2842328cf947f7",
+    "sustained_reporting.py": "19c796fed9640f8b209bb84e28524ae44c7ad4f1495f9c1c37345de683d617ad"
+  },
+  "experiment": "cib_schedule_search_v1",
+  "stage": "confirm",
+  "selection": {
+    "schema": "cib_schedule_selection_v1",
+    "config": {
+      "datasets": [
+        {
+          "name": "football",
+          "path": "data/football/edges.csv",
+          "nodes_path": "data/football/nodes.csv"
+        }
+      ],
+      "seed": 20261207,
+      "activities": [
+        "exponential",
+        "power_law",
+        "negative_binomial"
+      ],
+      "activity_replicates": 3,
+      "activity_floor": 0.45,
+      "betas": [
+        0.5,
+        0.7
+      ],
+      "budgets": [
+        2,
+        4,
+        6,
+        9,
+        12
+      ],
+      "horizons": [
+        3,
+        6,
+        10
+      ],
+      "linear_slopes": [
+        -0.8,
+        -0.4,
+        0.4,
+        0.8
+      ],
+      "exponential_rates": [
+        -2.0,
+        -1.0,
+        1.0,
+        2.0
+      ],
+      "tune_trials": 15,
+      "confirm_trials": 60,
+      "static_plans": 5,
+      "mc_samples": 300,
+      "checkpoint_rows": 12,
+      "initial_tail_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "two_pulse_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ]
+    },
+    "tuning_raw_sha256": "562cf217539dea5049835f5f208fea28fe1163c88b9d3d4505dbe62f9b983d97",
+    "budgets": {
+      "2": {
+        "overall": "schedule_2",
+        "families": {
+          "uniform": "schedule_0-0-1-0-0-1",
+          "linear": "schedule_1-0-1",
+          "exponential": "schedule_1-0-0-0-0-1",
+          "initial_tail": "schedule_1-0-0-0-0-1",
+          "two_pulse": "schedule_1-0-0-0-0-1"
+        }
+      },
+      "4": {
+        "overall": "schedule_4",
+        "families": {
+          "uniform": "schedule_1-1-2",
+          "linear": "schedule_2-1-1",
+          "exponential": "schedule_3-0-1",
+          "initial_tail": "schedule_3-0-1",
+          "two_pulse": "schedule_3-0-1"
+        }
+      },
+      "6": {
+        "overall": "schedule_6",
+        "families": {
+          "uniform": "schedule_2-2-2",
+          "linear": "schedule_3-2-1",
+          "exponential": "schedule_5-0-1",
+          "initial_tail": "schedule_4-1-1",
+          "two_pulse": "schedule_4-0-2"
+        }
+      },
+      "9": {
+        "overall": "schedule_9",
+        "families": {
+          "uniform": "schedule_3-3-3",
+          "linear": "schedule_5-3-1",
+          "exponential": "schedule_7-1-1",
+          "initial_tail": "schedule_6-1-2",
+          "two_pulse": "schedule_6-0-3"
+        }
+      },
+      "12": {
+        "overall": "schedule_12",
+        "families": {
+          "uniform": "schedule_4-4-4",
+          "linear": "schedule_7-4-1",
+          "exponential": "schedule_10-1-1",
+          "initial_tail": "schedule_9-0-1-0-1-1",
+          "two_pulse": "schedule_9-0-3"
+        }
+      }
+    }
+  },
+  "artifact_role": "merged_analysis",
+  "merged_sources": [
+    {
+      "path": "/Users/kyledu/Classes/2026/INFO6850/cs6850-dynamic-budget/output/schedule-a",
+      "families": [
+        "linear",
+        "exponential"
+      ],
+      "environments": {
+        "tune": {
+          "python": "3.12.4",
+          "versions": {
+            "numpy": "1.26.4",
+            "networkx": "3.2.1",
+            "pandas": "2.2.2",
+            "matplotlib": "3.8.4"
+          }
+        },
+        "confirm": {
+          "python": "3.12.4",
+          "versions": {
+            "numpy": "1.26.4",
+            "networkx": "3.2.1",
+            "pandas": "2.2.2",
+            "matplotlib": "3.8.4"
+          }
+        }
+      },
+      "code": {
+        "__init__.py": "93b291971fd8bc3455dd0ae8fdff26075f047323f1aeb697c5db13d9c653ae06",
+        "budget_experiment.py": "bd9ee3c6baefe2213dd0aaef2603a71f016e10ef3f54a0864d5275a0d004a913",
+        "budget_merge.py": "70a8252d334e55293cfa89fa6726b27852fd7890b161fd61fe0db81bb58740f5",
+        "budget_mock.py": "a0c909b0411882d2b39cdbcbe8705bebc7a4b419129ab002fd2edd2259589323",
+        "budget_policy.py": "5b77e4f95546a02f25c52e383fcb7905b65122bd0e05da64ea70091a9ffdfd88",
+        "budget_reporting.py": "a24c3d02122483f317b46b25cf4f3acdc15d4896a5599a4f75d7fd1e3a3ded05",
+        "budget_split.py": "59656828ce78ad3fb58ee227fa9f1c681204cfb0cfe81e941dbf355008ebfab5",
+        "diffusion.py": "14c2e75d8b5033d6d4de48ad9c8bdd045830d3a773b6a221ac3e3bcb7a81f16f",
+        "experiments.py": "771db2ebaa776b3f5cbaefa630f079adf626466a44f5fa5871be51b65d685bcd",
+        "immunization.py": "92a5d3cf000055f8ffda1fa6e1f3e659ebbf097c99722b5c2e0e46a00511b418",
+        "network.py": "d9fbabedd95de65a5fb62bc4d94fc1214bbb4af0d0485a7319759fb4d31a7173",
+        "prepare_datasets.py": "ecb2e3117763a99d6568c2c4fcdeba8e44a6760bd9fa37b354f5da8b2d827884",
+        "ranking.py": "d1b7fcec4c6c4d4403096945847780b10a1176ce55dc796f717e9314575cb2c3",
+        "reporting.py": "5be128967f2108941ff76e64801952f15f8caa5af2c8f1c680105b3ee9d94763",
+        "research_analysis.py": "ebe00a485b18ed3022306ac8b7642e566537081f6cafbb22d24d19ee6af30f33",
+        "sustained_dynamic.py": "eb97af6a2ea2450ae6cf5ba241e42f6b2eac4005e701023cea2842328cf947f7",
+        "sustained_reporting.py": "19c796fed9640f8b209bb84e28524ae44c7ad4f1495f9c1c37345de683d617ad"
+      },
+      "tune_raw_sha256": "422e9acc3abcc7a150957824742a0d6bde3f971dc96954cf7f34a5ef11229641",
+      "confirm_raw_sha256": "8053ddf662d3a0ea05743de41d9655cce4d64291f83bfbf8c6e0bb1b5f9c1c94",
+      "tune_manifest_sha256": "c91f48efd3867df7fc7c7f8740ddb0cfacda58c5ac42675f686de3fedc7a373c",
+      "confirm_manifest_sha256": "cf8ca9e2e2f7c00b34f93e035bdb8dc0b6a893513eea99b7328a6cb6d3db5f3a",
+      "selection_sha256": "1c9e1526bb290d40296f10e7733b511cc900eefae3435b09b50b519d97e44ed4",
+      "measured_seconds": {
+        "tune": {
+          "runtime_seconds": 30779.380975700566,
+          "planning_seconds": 682.7420580763137,
+          "actual_planning_seconds": 684.5363517013611
+        },
+        "confirm": {
+          "runtime_seconds": 26505.12413442973,
+          "planning_seconds": 916.4343031280441,
+          "actual_planning_seconds": 916.4343031280441
+        }
+      }
+    },
+    {
+      "path": "/Users/kyledu/Classes/2026/INFO6850/cs6850-dynamic-budget/output/schedule-b",
+      "families": [
+        "uniform",
+        "initial_tail",
+        "two_pulse"
+      ],
+      "environments": {
+        "tune": {
+          "python": "3.11.15",
+          "versions": {
+            "numpy": "2.4.4",
+            "networkx": "3.6.1",
+            "pandas": "3.0.2",
+            "matplotlib": "3.10.8"
+          }
+        },
+        "confirm": {
+          "python": "3.11.15",
+          "versions": {
+            "numpy": "2.4.4",
+            "networkx": "3.6.1",
+            "pandas": "3.0.2",
+            "matplotlib": "3.10.8"
+          }
+        }
+      },
+      "code": {
+        "__init__.py": "93b291971fd8bc3455dd0ae8fdff26075f047323f1aeb697c5db13d9c653ae06",
+        "budget_experiment.py": "bd9ee3c6baefe2213dd0aaef2603a71f016e10ef3f54a0864d5275a0d004a913",
+        "budget_merge.py": "70a8252d334e55293cfa89fa6726b27852fd7890b161fd61fe0db81bb58740f5",
+        "budget_mock.py": "a0c909b0411882d2b39cdbcbe8705bebc7a4b419129ab002fd2edd2259589323",
+        "budget_policy.py": "5b77e4f95546a02f25c52e383fcb7905b65122bd0e05da64ea70091a9ffdfd88",
+        "budget_reporting.py": "a24c3d02122483f317b46b25cf4f3acdc15d4896a5599a4f75d7fd1e3a3ded05",
+        "budget_split.py": "59656828ce78ad3fb58ee227fa9f1c681204cfb0cfe81e941dbf355008ebfab5",
+        "diffusion.py": "14c2e75d8b5033d6d4de48ad9c8bdd045830d3a773b6a221ac3e3bcb7a81f16f",
+        "experiments.py": "771db2ebaa776b3f5cbaefa630f079adf626466a44f5fa5871be51b65d685bcd",
+        "immunization.py": "92a5d3cf000055f8ffda1fa6e1f3e659ebbf097c99722b5c2e0e46a00511b418",
+        "network.py": "d9fbabedd95de65a5fb62bc4d94fc1214bbb4af0d0485a7319759fb4d31a7173",
+        "prepare_datasets.py": "ecb2e3117763a99d6568c2c4fcdeba8e44a6760bd9fa37b354f5da8b2d827884",
+        "ranking.py": "d1b7fcec4c6c4d4403096945847780b10a1176ce55dc796f717e9314575cb2c3",
+        "reporting.py": "5be128967f2108941ff76e64801952f15f8caa5af2c8f1c680105b3ee9d94763",
+        "research_analysis.py": "ebe00a485b18ed3022306ac8b7642e566537081f6cafbb22d24d19ee6af30f33",
+        "sustained_dynamic.py": "eb97af6a2ea2450ae6cf5ba241e42f6b2eac4005e701023cea2842328cf947f7",
+        "sustained_reporting.py": "19c796fed9640f8b209bb84e28524ae44c7ad4f1495f9c1c37345de683d617ad"
+      },
+      "tune_raw_sha256": "058ae67eab3efa057c01f09bd4348915e361f136c0fe35ac76178e34c35d035d",
+      "confirm_raw_sha256": "29b21aa8d443d5c786b39de73aa88c22f166eda3e75833b31f1cbd29095a0f40",
+      "tune_manifest_sha256": "7256206018a363aed4d69e97c7104690c1d935b3a1ba7097e424ee5883ea5cd4",
+      "confirm_manifest_sha256": "ddc81d1fe3070e0dbe8eb146048bdc306f1511f89bfe31d71d7183c430ad65fc",
+      "selection_sha256": "57c82e8e36e628e86bed6b42bd8d2a53cfe11cfe7e373ffd73f0be6e2deb9d01",
+      "measured_seconds": {
+        "tune": {
+          "runtime_seconds": 21434.93370235141,
+          "planning_seconds": 508.3811275400658,
+          "actual_planning_seconds": 508.3811275400658
+        },
+        "confirm": {
+          "runtime_seconds": 17948.458412591397,
+          "planning_seconds": 507.7734903021337,
+          "actual_planning_seconds": 507.7734903021337
+        }
+      }
+    }
+  ],
+  "merge_audit": {
+    "allow_environment_differences": true,
+    "environment_differences": [
+      {
+        "path": "/Users/kyledu/Classes/2026/INFO6850/cs6850-dynamic-budget/output/schedule-a",
+        "stage": "tune",
+        "differences": {
+          "versions": {
+            "source": {
+              "numpy": "1.26.4",
+              "networkx": "3.2.1",
+              "pandas": "2.2.2",
+              "matplotlib": "3.8.4"
+            },
+            "analysis": {
+              "numpy": "2.4.4",
+              "networkx": "3.6.1",
+              "pandas": "3.0.2",
+              "matplotlib": "3.10.8"
+            }
+          },
+          "python": {
+            "source": "3.12.4",
+            "analysis": "3.11.15"
+          }
+        }
+      },
+      {
+        "path": "/Users/kyledu/Classes/2026/INFO6850/cs6850-dynamic-budget/output/schedule-a",
+        "stage": "confirm",
+        "differences": {
+          "versions": {
+            "source": {
+              "numpy": "1.26.4",
+              "networkx": "3.2.1",
+              "pandas": "2.2.2",
+              "matplotlib": "3.8.4"
+            },
+            "analysis": {
+              "numpy": "2.4.4",
+              "networkx": "3.6.1",
+              "pandas": "3.0.2",
+              "matplotlib": "3.10.8"
+            }
+          },
+          "python": {
+            "source": "3.12.4",
+            "analysis": "3.11.15"
+          }
+        }
+      }
+    ],
+    "analysis_environment": {
+      "python": "3.11.15",
+      "versions": {
+        "numpy": "2.4.4",
+        "networkx": "3.6.1",
+        "pandas": "3.0.2",
+        "matplotlib": "3.10.8"
+      }
+    },
+    "analysis_code": {
+      "__init__.py": "93b291971fd8bc3455dd0ae8fdff26075f047323f1aeb697c5db13d9c653ae06",
+      "budget_experiment.py": "bd9ee3c6baefe2213dd0aaef2603a71f016e10ef3f54a0864d5275a0d004a913",
+      "budget_merge.py": "a27b805d764ea7477b96af3a531be716a28261a5fb533b2987e836b01b647a51",
+      "budget_mock.py": "a0c909b0411882d2b39cdbcbe8705bebc7a4b419129ab002fd2edd2259589323",
+      "budget_policy.py": "5b77e4f95546a02f25c52e383fcb7905b65122bd0e05da64ea70091a9ffdfd88",
+      "budget_reporting.py": "a24c3d02122483f317b46b25cf4f3acdc15d4896a5599a4f75d7fd1e3a3ded05",
+      "budget_split.py": "59656828ce78ad3fb58ee227fa9f1c681204cfb0cfe81e941dbf355008ebfab5",
+      "diffusion.py": "14c2e75d8b5033d6d4de48ad9c8bdd045830d3a773b6a221ac3e3bcb7a81f16f",
+      "experiments.py": "771db2ebaa776b3f5cbaefa630f079adf626466a44f5fa5871be51b65d685bcd",
+      "immunization.py": "92a5d3cf000055f8ffda1fa6e1f3e659ebbf097c99722b5c2e0e46a00511b418",
+      "network.py": "d9fbabedd95de65a5fb62bc4d94fc1214bbb4af0d0485a7319759fb4d31a7173",
+      "prepare_datasets.py": "ecb2e3117763a99d6568c2c4fcdeba8e44a6760bd9fa37b354f5da8b2d827884",
+      "ranking.py": "d1b7fcec4c6c4d4403096945847780b10a1176ce55dc796f717e9314575cb2c3",
+      "reporting.py": "5be128967f2108941ff76e64801952f15f8caa5af2c8f1c680105b3ee9d94763",
+      "research_analysis.py": "ebe00a485b18ed3022306ac8b7642e566537081f6cafbb22d24d19ee6af30f33",
+      "sustained_dynamic.py": "eb97af6a2ea2450ae6cf5ba241e42f6b2eac4005e701023cea2842328cf947f7",
+      "sustained_reporting.py": "19c796fed9640f8b209bb84e28524ae44c7ad4f1495f9c1c37345de683d617ad"
+    },
+    "shared_evaluations_checked": {
+      "tune": 5940,
+      "confirm": 12960
+    }
+  }
+}
